@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Каталог товаров</h1>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Поиск товаров...">
+            <button onclick="searchProducts()">Найти</button>
+        </div>
+        <div id="productList" class="product-grid">
+
+        </div>
+        <div id="productDetail" class="product-detail" style="display: none;">
+            <button onclick="hideProductDetail()">← Назад к каталогу</button>
+            <div id="detailContent"></div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
